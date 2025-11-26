@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body,
+#app {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  background-color: #000 !important; /* чёрный фон во всех случаях */
+  overscroll-behavior: none;
+  color-scheme: dark;
+}
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  background: #000;
+  z-index: -1;
+}

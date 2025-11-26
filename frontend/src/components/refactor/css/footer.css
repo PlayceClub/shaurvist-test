@@ -1,0 +1,132 @@
+.footer {
+  width: 100%;
+  text-align: center;
+  padding: 14px 20px;
+  background: rgba(0,0,0,0.35);
+  backdrop-filter: blur(12px);
+  border-top: 1px solid rgb(216 121 45 / 40%);
+  color: rgba(255, 177, 106, 0.8); /* мягкий золотой текст */
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  font-size: 0.85rem;
+  line-height: 1.4;
+}
+
+.footer-content p {
+  margin: 4px 0 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+}
+.footer-content .icon-wrapper.mail:hover .icon {
+  transform: translateY(-2px);
+  stroke: #ff8f2a; /* яркий оранжево-золотой для акцента */
+}
+.footer {
+  width: 100%;
+  padding: 12px 16px;
+  background: rgba(0,0,0,0.35);
+  backdrop-filter: blur(12px);
+  text-align: center;
+  color: #ffb16a;
+  font-size: 0.85rem;
+  line-height: 1.4;
+  border-top: 1px solid rgba(216,121,45,0.4);
+}
+
+.footer-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  color: #c1844d;
+}
+.footer p {
+  margin-top: 12px; /* отступ сверху */
+  margin-bottom: 0; /* если нужно убрать нижний отступ */
+  text-align: center; /* на всякий случай */
+  font-size: 0.75rem; /* сохранить стиль */
+  opacity: 0.7; /* если нужно */
+}
+.footer-toggle {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  padding: 10px 16px;
+  background: rgba(255,177,106,0.8);
+  border: none;
+  border-radius: 10px;
+  color: #000;
+  font-weight: 600;
+  cursor: pointer;
+  z-index: 400;
+  transition: all 0.3s ease;
+}
+.footer-toggle:hover {
+  background: rgba(255,177,106,1);
+}
+
+/* Футер скрыт и выезжает справа */
+.footer {
+  transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+/* Футер скрыт и выезжает слева */
+@media (max-height: 1100px) {
+  .footer {
+    position: fixed;
+    top: 0;
+    left: 0; /* вместо right */
+    width: 300px; 
+    height: 100%;
+    padding: 20px;
+    transform: translateX(-100%); /* скрыт за левой границей */
+    opacity: 0;
+    z-index: 350;
+    border-right: 1px solid rgba(255,177,106,0.35); /* вместо border-left */
+    background-color: #2115054a; /* если нужно фон */
+    color: #fff;
+    transition: transform 0.3s ease, opacity 0.3s ease;
+  }
+
+  .footer.open {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+.footer-qr {
+  position: absolute; /* плавает внутри футера */
+  bottom: 16px;       /* отступ снизу */
+  right: 16px;        /* отступ справа */
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 10px;
+  background: rgba(255, 177, 106, 0.9);
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  z-index: 500;
+  max-width: 200px;
+}
+
+.footer-qr:hover {
+  background: rgba(255, 177, 106, 1);
+}
+
+.footer-qr .qr-svg {
+  width: 22px;
+  height: 22px;
+  fill: #000;
+}
+
+.footer-qr .qr-label {
+  font-weight: 600;
+  font-size: 0.85rem;
+  color: #000;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}

@@ -1,0 +1,106 @@
+.qr-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.55);
+  backdrop-filter: blur(4px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 500;
+}
+
+.qr-modal {
+  max-width: 320px; /* увеличили */
+  padding: 20px; 
+  background: rgba(20, 20, 20, 0.85);
+  border: 1px solid rgba(255, 177, 106, 0.35);
+  box-shadow: 0 0 20px rgba(255, 177, 106, 0.35);
+  text-align: center;
+  animation: fadeIn 0.4s ease;
+}
+
+.qr-image {
+  width: 100%;
+  max-width: 300px; /* или другой максимум */
+  height: auto;      /* сохраняет пропорции */
+  border-radius: 8px;
+  display: block;
+  margin: 0 auto;
+}
+
+
+.qr-close {
+  margin-top: 18px;
+  padding: 8px 16px;
+  background: rgba(255, 177, 106, 0.25);
+  border: 1px solid rgba(255, 177, 106, 0.4);
+  border-radius: 10px;
+  color: #ffb16a;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.qr-close:hover {
+  background: rgba(255, 177, 106, 0.35);
+  box-shadow: 0 0 10px rgba(255, 177, 106, 0.45);
+}
+
+/* Анимация */
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.95); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+.qr-widget {
+  position: relative;
+  top: 12px;
+  left: 0; /* чтобы не пересекалось с языковым селектором */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  cursor: pointer;
+  text-decoration: none;
+  z-index: 300;
+}
+
+.qr-icon {
+  width: 46px;
+  height: 46px;
+  background: rgba(255, 177, 106, 0.25);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 177, 106, 0.35);
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all .25s ease;
+}
+
+.qr-svg {
+  width: 24px;
+  height: 24px;
+  fill: #ffb16a;
+  opacity: 0.9;
+  transition: opacity .2s ease, transform .2s ease;
+}
+
+.qr-widget:hover .qr-icon {
+  transform: scale(1.08);
+  box-shadow: 0 0 14px rgba(255, 177, 106, 0.55);
+}
+
+.qr-widget:hover .qr-svg {
+  opacity: 1;
+  transform: translateY(-2px);
+}
+
+.qr-label {
+  font-size: 0.75rem;
+  color: rgba(255, 177, 106, 0.85);
+  font-weight: 500;
+  user-select: none;
+}

@@ -1,0 +1,55 @@
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.55);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 100;
+  backdrop-filter: blur(6px);
+}
+.modal-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  justify-content: center;
+  margin-bottom: 12px;
+}
+.modal-content {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(18px) saturate(180%);
+  border: 1px solid rgba(255,255,255,0.25);
+  border-radius: 16px;
+  padding: 20px 24px; /* меньше внутренних отступов */
+  box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+  text-align: center;
+  color: #fff;
+  animation: fadeIn 0.3s ease-out;
+  max-width: 400px;
+  width: 90%;
+  max-height: 85vh; /* ограничение по высоте */
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between; /* равномерное распределение контента */
+  overflow: hidden;
+}
+
+.modal-content h2 {
+  margin-bottom: 20px;
+  color: #ffb16a;
+}
+.modal-title {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #ffb16a;
+}
+.modal-actions {
+  display: flex;
+  justify-content: center;
+  padding-top: 8px;
+  margin-top: auto;
+}
+.modal-actions[style*="display: flex"] {
+  opacity: 1;
+  transform: translateY(0);
+}

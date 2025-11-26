@@ -1,0 +1,34 @@
+.contact-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  color: rgba(255, 177, 106, 0.85);
+  text-decoration: none;
+  transition: color .2s ease;
+}
+
+.contact-link:hover {
+  color: #fa9031;
+}
+
+.contact-line {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  margin: 0;
+}
+
+.contact-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  color: #ffb16a;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.contact-link:hover {
+  color: #fa9031;
+}
